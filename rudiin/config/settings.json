@@ -1,0 +1,72 @@
+{
+  "system": {
+    "name": "Rudiin OS",
+    "version": "1.0.0",
+    "user": "Användare",
+    "language": "sv"
+  },
+  "display": {
+    "theme": "rudiin",
+    "font_scale": 1.0,
+    "high_contrast": false,
+    "fullscreen": true
+  },
+  "apps": [
+    {
+      "id": "browser",
+      "label": "Internet",
+      "icon": "🌐",
+      "color": "#1a74e8",
+      "enabled": true
+    },
+    {
+      "id": "photos",
+      "label": "Bilder",
+      "icon": "🌅",
+      "color": "#ff9500",
+      "enabled": true
+    },
+    {
+      "id": "music",
+      "label": "Musik",
+      "icon": "🎧",
+      "color": "#fc3c44",
+      "enabled": true
+    },
+    {
+      "id": "video",
+      "label": "TV",
+      "icon": "🎬",
+      "color": "#2c2c3a",
+      "enabled": true
+    },
+    {
+      "id": "notes",
+      "label": "Anteckningar",
+      "icon": "📝",
+      "color": "#ffd60a",
+      "enabled": true
+    },
+    {
+      "id": "calculator",
+      "label": "Kalkylator",
+      "icon": "🔢",
+      "color": "#1c1c2a",
+      "enabled": true
+    },
+    {
+      "id": "contacts",
+      "label": "Kontakter",
+      "icon": "👤",
+      "color": "#34c759",
+      "enabled": true
+    },
+    {
+      "id": "settings",
+      "label": "Inställningar",
+      "icon": "⚙",
+      "color": "#8e8e93",
+      "enabled": true
+    }
+  ]
+}

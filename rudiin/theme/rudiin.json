@@ -1,0 +1,55 @@
+{
+  "name": "Rudiin macOS Dark",
+  "colors": {
+    "bg":              "#111118",
+    "wallpaper_top":   "#0d0d1f",
+    "wallpaper_mid":   "#1a0f3c",
+    "wallpaper_bot":   "#0a1628",
+    "menubar":         "#1a1a1f",
+    "menubar_border":  "#2a2a35",
+    "dock_bg":         "#252530",
+    "dock_border":     "#35354a",
+    "surface":         "#1e1e2a",
+    "surface2":        "#28283a",
+    "surface3":        "#32324a",
+    "accent":          "#0a84ff",
+    "accent_hover":    "#409cff",
+    "accent_glow":     "#0a84ff44",
+    "green":           "#32d74b",
+    "yellow":          "#ffd60a",
+    "red":             "#ff453a",
+    "text":            "#f0f0f5",
+    "text2":           "#a0a0b8",
+    "text3":           "#606078",
+    "border":          "#2a2a3a",
+    "shadow":          "#00000088"
+  },
+  "fonts": {
+    "menubar":  ["SF Pro Display", 13, "normal"],
+    "clock_lg": ["SF Pro Display", 72, "normal"],
+    "clock_sm": ["SF Pro Display", 13, "normal"],
+    "greeting": ["SF Pro Display", 18, "normal"],
+    "dock_lbl": ["SF Pro Display", 11, "normal"],
+    "app_title":["SF Pro Display", 13, "bold"],
+    "body":     ["SF Pro Display", 14, "normal"],
+    "small":    ["SF Pro Display", 12, "normal"]
+  },
+  "fonts_fallback": {
+    "menubar":  ["Segoe UI", 13, "normal"],
+    "clock_lg": ["Segoe UI Light", 72, "normal"],
+    "clock_sm": ["Segoe UI", 13, "normal"],
+    "greeting": ["Segoe UI Light", 18, "normal"],
+    "dock_lbl": ["Segoe UI", 11, "normal"],
+    "app_title":["Segoe UI", 13, "bold"],
+    "body":     ["Segoe UI", 14, "normal"],
+    "small":    ["Segoe UI", 12, "normal"]
+  },
+  "dock": {
+    "icon_base":  60,
+    "icon_peak":  88,
+    "spread":     90,
+    "padding_x":  14,
+    "padding_y":  10,
+    "height":     100
+  }
+}
